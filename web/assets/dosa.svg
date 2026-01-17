@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80">
+  <rect rx="12" width="120" height="80" fill="#FFD49A" />
+  <g transform="translate(10,12)">
+    <rect width="100" height="56" rx="8" fill="#FFB86B" />
+    <circle cx="86" cy="14" r="10" fill="#FF9A3C" />
+    <text x="12" y="34" font-size="20" font-family="Segoe UI, Arial" fill="#4B2E1E">Dosa</text>
+  </g>
+</svg>
+

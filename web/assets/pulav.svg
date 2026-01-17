@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80">
+  <rect rx="12" width="120" height="80" fill="#FFF7E6" />
+  <g transform="translate(10,12)">
+    <rect width="100" height="16" rx="4" fill="#FFD05A" />
+    <rect y="22" width="100" height="16" rx="4" fill="#FFD976" />
+    <text x="10" y="54" font-size="16" font-family="Segoe UI, Arial" fill="#7A4B1B">Pulav</text>
+  </g>
+</svg>
+

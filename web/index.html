@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Canteen - Billing (Frontend)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Smart Canteen</h1>
+    <p>Simple static frontend (no backend calls). Prices and GST mirror your Java app.</p>
+  </header>
+
+  <main class="container">
+    <section class="menu">
+      <h2>Menu</h2>
+      <div id="menu-list" class="menu-list"></div>
+    </section>
+
+    <aside class="cart">
+      <h2>Cart</h2>
+      <div id="cart-list" class="cart-list"></div>
+      <div class="totals">
+        <div>Subtotal: <span id="subtotal">₹0.00</span></div>
+        <div>GST (<span id="gst-percent">10</span>%): <span id="gst-amount">₹0.00</span></div>
+        <div class="grand">Grand Total: <span id="grand-total">₹0.00</span></div>
+      </div>
+      <div class="cart-actions">
+        <button id="download-pdf">Download Bill (PDF)</button>
+        <button id="clear-cart">Clear Cart</button>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <small>This frontend is static and doesn't modify or call your Java backend. See web/README.md for details.</small>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <!-- html2canvas provides a reliable way to render DOM to an image so jsPDF can produce an accurate PDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="menu.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

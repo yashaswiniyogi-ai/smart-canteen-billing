@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80">
+  <rect rx="12" width="120" height="80" fill="#E6F3FF" />
+  <g transform="translate(10,10)">
+    <ellipse cx="42" cy="34" rx="34" ry="20" fill="#FFF" stroke="#D6E9FF" stroke-width="2" />
+    <text x="10" y="48" font-size="16" font-family="Segoe UI, Arial" fill="#2B4F6F">Idli</text>
+  </g>
+</svg>
+

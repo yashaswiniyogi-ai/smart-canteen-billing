@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80">
+  <rect rx="12" width="120" height="80" fill="#F0FFF4" />
+  <g transform="translate(10,12)">
+    <rect width="36" height="36" rx="8" fill="#C9F6D1" />
+    <rect x="44" width="36" height="36" rx="8" fill="#A8F0B1" />
+    <text x="10" y="64" font-size="16" font-family="Segoe UI, Arial" fill="#2B6B3A">Pongal</text>
+  </g>
+</svg>
+
